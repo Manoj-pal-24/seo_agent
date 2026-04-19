@@ -54,24 +54,41 @@
 🚀 QUICK START (5 MINUTES)
 ════════════════════════════════════════════════════════════════════════════════
 
-STEP 1: Navigate to folder
-   cd "Desktop\seo agent"
+⭐ IMPORTANT: .env file is NOT in the repository (contains secret API keys)
+   You MUST create it first!
 
-STEP 2: Run setup
-   setup.bat
+STEP 1: Get API Key (1 minute) ⭐ CRITICAL
+   ✅ Go to: https://console.groq.com
+   ✅ Sign up (free)
+   ✅ Copy your API key
 
-STEP 3: Add API key
-   Edit .env file
-   Add: GROQ_API_KEY=your_key_from_groq
+STEP 2: Create & Edit .env file (1 minute) ⭐ CRITICAL
+   ✅ Run: setup.bat (or manually copy .env.example to .env)
+   ✅ Open .env file with notepad
+   ✅ Replace: GROQ_API_KEY=your_groq_api_key_here
+   ✅ With your actual key: GROQ_API_KEY=gsk_XXXXX...
 
-STEP 4: Start backend
-   run_backend.bat
+STEP 3: Run Everything (2 minutes)
+   ✅ Run: run_all.bat
+   ✅ This starts both backend AND frontend
+   ✅ Wait 3-4 seconds for servers to start
 
-STEP 5: Open frontend
-   Double-click: frontend/index.html
+STEP 4: Open Browser
+   ✅ Go to: http://localhost:8080
+   ✅ Start analyzing websites!
 
-STEP 6: Analyze websites!
-   Enter URL → Click Analyze → See results
+
+🆘 COMMON ISSUES
+════════════════════════════════════════════════════════════════════════════════
+
+Problem: "ERROR: .env file not found!"
+Solution: Follow STEP 2 above - create .env with your API key
+
+Problem: "GROQ_API_KEY not found"  
+Solution: Make sure you edited .env and saved it with your real API key
+
+Problem: Frontend page shows "Connection refused"
+Solution: Make sure backend started (you should see ✅ BOTH SERVERS ARE RUNNING!)
 
 
 📚 DOCUMENTATION GUIDE

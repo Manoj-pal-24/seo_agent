@@ -1,32 +1,68 @@
 # ⚡ QUICK START GUIDE (5 Minutes to Running)
 
+> ⚠️ **IMPORTANT FOR FIRST-TIME USERS**
+> The `.env` file is NOT included in the repository (it contains your secret API keys)
+> You must create it before running the application
+
 ## 📋 Pre-Requirements
 
 - Windows, Mac, or Linux
 - Python 3.9+ installed
 - At least one API key:
-  - **Groq** (free): https://console.groq.com
+  - **Groq** (free): https://console.groq.com ⭐ Recommended for beginners
   - **OpenAI** (paid): https://openai.com
-
-## 🎯 NEW: Automatic LLM Provider Switching
-
-✨ **The agent automatically switches between LLM providers if one fails!**
-
-- Primary provider (set in `.env`): OpenAI (GPT-4) or Groq (Llama)
-- Fallback provider: Automatically used if primary fails
-- **No manual intervention needed** - the system handles it automatically!
-
-📖 See [LLM_SWITCHING_GUIDE.md](LLM_SWITCHING_GUIDE.md) for detailed info
 
 ---
 
-## ⚡ EASIEST WAY: Run Everything with One Command
+## 🚀 STEP 1: Create .env File with API Key (2 minutes) ⭐ REQUIRED FIRST
 
 ### Windows:
 ```bash
-# Double-click: run_all.bat
-# OR in terminal:
-run_all.bat
+# Copy .env.example to .env
+Copy-Item .env.example .env
+
+# Open .env and add your API key
+notepad .env
+```
+
+### Mac/Linux:
+```bash
+# Copy .env.example to .env
+cp .env.example .env
+
+# Open .env and add your API key
+nano .env  # or: vim .env
+```
+
+### 🔑 Add Your API Key to .env
+
+**Get Free Groq API (Recommended):**
+1. Go to https://console.groq.com
+2. Sign up (free)
+3. Copy your API key
+4. In `.env`, find this line and replace with your key:
+   ```
+   GROQ_API_KEY=your_groq_api_key_here
+   ```
+
+**Example `.env` file:**
+```
+GROQ_API_KEY=gsk_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+PRIMARY_LLM=groq
+GROQ_MODEL=mixtral-8x7b-32768
+```
+
+---
+
+## ⚡ STEP 2: Run Everything with One Command
+
+### Windows:
+```bash
+# Make sure you're in the project directory first
+cd "c:\Users\Lenovo\OneDrive\Desktop\seo agent"
+
+# Run the application
+python run_all.py
 ```
 
 ### Mac/Linux:
@@ -36,11 +72,11 @@ python run_all.py
 
 This will start **BOTH backend and frontend automatically!** Then just:
 1. Open browser to: **http://localhost:8080**
-2. Start analyzing websites!
+2. Start analyzing websites! 🎉
 
 ---
 
-## 🚀 Step 1: Setup (2 minutes)
+## 🚀 Step 3: Manual Setup (If you prefer more control)
 
 ### Windows:
 ```bash

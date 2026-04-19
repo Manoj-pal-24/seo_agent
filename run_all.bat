@@ -19,8 +19,32 @@ if not exist "venv\Scripts\activate.bat" (
 
 REM Check if .env exists
 if not exist ".env" (
+    echo.
+    echo ============================================================
     echo ❌ ERROR: .env file not found!
-    echo Please run: setup.bat
+    echo ============================================================
+    echo.
+    echo 📋 SETUP REQUIRED - Please follow these steps:
+    echo.
+    echo 1. GET YOUR API KEY:
+    echo    - Go to: https://console.groq.com
+    echo    - Sign up (free)
+    echo    - Copy your API key
+    echo.
+    echo 2. CREATE .env FILE:
+    echo    - Copy .env.example to .env
+    echo    - Or run: setup.bat
+    echo.
+    echo 3. EDIT .env FILE:
+    echo    - Open .env in notepad
+    echo    - Replace: GROQ_API_KEY=your_groq_api_key_here
+    echo    - With: GROQ_API_KEY=^<your actual key^>
+    echo.
+    echo 4. RUN AGAIN:
+    echo    - run_all.bat
+    echo.
+    echo ============================================================
+    echo.
     pause
     exit /b 1
 )

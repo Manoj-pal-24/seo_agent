@@ -59,9 +59,6 @@ if not exist ".env" (
     copy .env.example .env
     echo ✅ .env file created
     echo.
-    echo 📝 IMPORTANT: Edit .env and add your Groq API key
-    echo Get one at: https://console.groq.com
-    echo.
 )
 
 REM Create data directories
@@ -75,19 +72,23 @@ echo ============================================================
 echo  Setup Complete! 🎉
 echo ============================================================
 echo.
-echo Next steps:
+echo ⭐ CRITICAL NEXT STEP:
 echo.
-echo 1. Edit .env file in this directory
-echo    Add your Groq API key: GROQ_API_KEY=your_key_here
+echo 1. GET YOUR FREE API KEY:
+echo    📍 Go to: https://console.groq.com
+echo    📍 Sign up (free)
+echo    📍 Copy your API key
 echo.
-echo 2. Start the backend server:
-echo    Run: run_backend.bat
+echo 2. EDIT .env FILE:
+echo    📍 Open: .env (in this directory)
+echo    📍 Find this line:
+echo       GROQ_API_KEY=your_groq_api_key_here
+echo    📍 Replace with your actual key:
+echo       GROQ_API_KEY=gsk_XXXXXXXX...
 echo.
-echo 3. Open the frontend:
-echo    Open this file in your browser: frontend\index.html
-echo    OR Run: python -m http.server 8001 (in frontend folder)
-echo.
-echo 4. The frontend will connect to: http://localhost:8000
+echo 3. SAVE AND RUN:
+echo    📍 Save the .env file
+echo    📍 Run: run_all.bat
 echo.
 echo ============================================================
 echo.

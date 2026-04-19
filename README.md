@@ -36,13 +36,28 @@ seo agent/
 └── README.md                 # This file
 ```
 
+## ⚠️ IMPORTANT: First-Time Setup Required
+
+**`.env` file is NOT included in the repository** (it contains your secret API keys).  
+You MUST create it before running the application.
+
+### Quick Setup (2 minutes):
+1. Get a free API key: https://console.groq.com
+2. Copy: `cp .env.example .env` (Mac/Linux) or `Copy-Item .env.example .env` (Windows)
+3. Edit `.env` and add: `GROQ_API_KEY=your_key_here`
+4. Run: `python run_all.py`
+
+👉 **See [QUICK_START.md](QUICK_START.md) for detailed setup instructions**
+
+---
+
 ## 🚀 Quick Start
 
 ### 1. Prerequisites
 
 - Python 3.9+
 - pip (Python package manager)
-- Groq API key (free at https://console.groq.com)
+- Groq API key (free at https://console.groq.com) - Required
 - Optional: OpenAI API key (for GPT-4 upgrade)
 
 ### 2. Installation
@@ -62,7 +77,7 @@ venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-### 3. Configuration
+### 3. Configuration ⭐ CRITICAL STEP
 
 ```bash
 # Copy example environment file
@@ -70,6 +85,8 @@ cp .env.example .env
 
 # Edit .env and add your API keys
 # Windows: notepad .env
+# Mac/Linux: nano .env
+
 # You need at minimum:
 GROQ_API_KEY=your_groq_api_key_here
 ```
